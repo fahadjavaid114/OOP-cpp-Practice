@@ -19,12 +19,21 @@ Recovered labs and coding assignments from an Object-Oriented Programming course
 
 The 58 tasks comprise 59 C++ translation units and one header. Topics include pointers, references, arrays, strings, structures, classes, recursion, file I/O, constructors and operator overloading. Assignment 2 task 6 is a three-file class example.
 
-## Build an exercise
+## Local run setup
+
+Clone the repository (or download its ZIP and open the extracted folder):
+
+```sh
+git clone https://github.com/fahadjavaid114/OOP-cpp-Practice.git
+cd OOP-cpp-Practice
+```
+
 
 Use a C++17-capable compiler. Build programs individually (most have their own main function):
 
 ```sh
 g++ -std=c++17 lab-01/task-01.cpp -o task01
+./task01
 ```
 
 For the separate class and implementation:
